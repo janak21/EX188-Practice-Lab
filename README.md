@@ -46,6 +46,7 @@ Go through the exercises in order to build your skills.
 | 04 | **Networking** | [04-networking.md](exercises/04-networking.md) |
 | 05 | **Pods** | [05-pods.md](exercises/05-pods.md) |
 | 06 | **Systemd** | [06-systemd.md](exercises/06-systemd.md) |
+| 07 | **Advanced (Secrets, Skopeo, ARG)** | [07-advanced.md](exercises/07-advanced.md) |
 
 ---
 
@@ -70,7 +71,7 @@ We provide an automated grading tool to score your exercises and mock exam attem
 ---
 
 ## 🧹 Cleanup
-To reset the lab (remove all containers, pods, volumes, and networks) but **keep the images**:
+To reset the lab (remove all containers, pods, volumes, networks, secrets, and built images):
 
 ```bash
 ./lab-clean.sh
