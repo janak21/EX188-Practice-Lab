@@ -58,14 +58,14 @@ Once prepared, attempt the full mock exam.
 - **Constraint**: Tasks must be performed in order.
 
 ### ✅ Verification & Grading
-We provide an automated grading script to score your mock exam attempt.
+We provide an automated grading tool to score your exercises and mock exam attempts.
 
-1.  Complete the exam.
-2.  Run the grader:
+1.  Perform an exercise or the mock exam.
+2.  Run the centralized grader:
     ```bash
-    ./grade-exam.sh
+    ./grade-lab.sh
     ```
-3.  Check for `[PASS]` on all checks.
+3.  Select the corresponding module from the menu and check for `[PASS]`.
 
 ---
 

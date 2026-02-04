@@ -14,6 +14,7 @@ podman exec container-a ping -c 2 container-b
 
 # 3. Host Network
 podman run -d --name net-host --net host docker.io/library/nginx
+# Use sudo if permission denied then delete the container once exercise is completed
 # Verify
 # ss -tulpn | grep 80
 # or podman inspect net-host --format '{{.NetworkSettings.Networks}}' (should be empty or host)
